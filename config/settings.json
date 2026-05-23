@@ -1,0 +1,68 @@
+{
+    "jarvis": {
+        "version": "2.0",
+        "name": "KaliSOC Jarvis",
+        "log_dir": "logs",
+        "refresh_interval": 2
+    },
+    "firewall": {
+        "auto_enable": true,
+        "default_policy": "deny",
+        "allowed_ports": [22, 80, 443, 8080],
+        "blocked_ips": [],
+        "rate_limit_ping": true,
+        "ping_limit_per_second": 5,
+        "log_blocked": true
+    },
+    "ids": {
+        "enabled": true,
+        "port_scan_threshold": 10,
+        "port_scan_window": 5,
+        "brute_force_threshold": 5,
+        "brute_force_window": 60,
+        "ping_flood_threshold": 20,
+        "ping_flood_window": 5,
+        "monitor_interfaces": ["any"],
+        "log_file": "logs/ids.log",
+        "use_scapy": true
+    },
+    "integrity": {
+        "monitored_files": [
+            "/etc/passwd",
+            "/etc/shadow",
+            "/etc/sudoers",
+            "/etc/ssh/sshd_config",
+            "/etc/hosts"
+        ],
+        "check_interval": 30,
+        "hash_algorithm": "sha256"
+    },
+    "network": {
+        "refresh_interval": 5,
+        "unknown_device_alert": true,
+        "known_devices": []
+    },
+    "alerts": {
+        "terminal_enabled": true,
+        "sound_enabled": false,
+        "log_all": true,
+        "levels": {
+            "INFO": "green",
+            "WARNING": "yellow",
+            "CRITICAL": "red"
+        }
+    },
+    "tools": {
+        "nmap": "/usr/bin/nmap",
+        "burpsuite": "burpsuite",
+        "wireshark": "wireshark",
+        "netcat": "nc",
+        "terminal": "x-terminal-emulator"
+    },
+    "voice": {
+        "enabled": false,
+        "wake_word": "jarvis",
+        "tts_rate": 150,
+        "tts_volume": 0.9
+    }
+}

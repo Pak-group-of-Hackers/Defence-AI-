@@ -1,0 +1,7 @@
+[2026-05-23 03:25:48] [COMMAND] CMD='hello' RESULT='UNKNOWN COMMAND'
+[2026-05-23 03:25:53] [COMMAND] CMD='help' RESULT='[36m╔══════════════════════════════════════════════════════════╗
+║             '
+[2026-05-23 03:27:02] [COMMAND] CMD='scan 192.168.1.1' RESULT='[36m[NMAP][0m Scan results for 192.168.1.1:
+[32mStarting Nmap 7.99 ( https://'
+[2026-05-23 03:27:43] [COMMAND] CMD='scan 192.168.1.105' RESULT='[36m[NMAP][0m Scan results for 192.168.1.105:
+[32mStarting Nmap 7.99 ( https:'

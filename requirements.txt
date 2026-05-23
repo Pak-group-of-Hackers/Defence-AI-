@@ -1,0 +1,21 @@
+# KaliSOC Jarvis - Python Requirements
+# Install with: pip install -r requirements.txt
+# Or on Kali: pip install -r requirements.txt --break-system-packages
+
+# ── Core / Required ─────────────────────────────────────────────────────
+rich>=13.0.0              # Cyberpunk TUI dashboard (primary UI)
+psutil>=5.9.0             # CPU, RAM, disk, network stats
+
+# ── Packet Capture (requires root) ──────────────────────────────────────
+# Uncomment if scapy is not pre-installed on your Kali:
+# scapy>=2.5.0
+
+# ── Voice Module (optional) ─────────────────────────────────────────────
+# Uncomment to enable voice features:
+# pyttsx3>=2.90             # Offline text-to-speech
+# vosk>=0.3.45              # Offline speech recognition
+
+# ── Pre-installed on Kali Linux ─────────────────────────────────────────
+# The following are typically pre-installed on Kali and do NOT need pip:
+#   scapy          (python3-scapy)
+#   python-nmap    (python3-nmap)

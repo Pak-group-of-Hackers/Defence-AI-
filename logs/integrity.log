@@ -1,0 +1,7 @@
+[2026-05-23 03:25:36] [INFO] Baseline: /etc/passwd [5bf86f617276637e...]
+[2026-05-23 03:25:36] [WARNING] Baseline: /etc/shadow [Permission denied (requires root)]
+[2026-05-23 03:25:36] [WARNING] Baseline: /etc/sudoers [Permission denied (requires root)]
+[2026-05-23 03:25:36] [INFO] Baseline: /etc/ssh/sshd_config [f1805313ad346bdb...]
+[2026-05-23 03:25:36] [INFO] Baseline: /etc/hosts [b351ad758be4339e...]
+[2026-05-23 03:25:36] [INFO] FIM baseline saved
+[2026-05-23 03:25:36] [INFO] FIM monitoring started
